@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pavan Govu</title>
+<meta name="description" content="Pavan Govu">
+<meta name="color-scheme" content="light dark">
+<style>
+  :root { --fg: #111; --muted: #6b6b6b; --bg: #fafafa; --line: #d9d9d9; }
+  @media (prefers-color-scheme: dark) {
+    :root { --fg: #f2f2f2; --muted: #9a9a9a; --bg: #0e0e0e; --line: #333; }
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body {
+    display: grid; place-items: center;
+    background: var(--bg); color: var(--fg);
+    font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { text-align: center; padding: 24px; }
+  h1 { margin: 0 0 20px; font-size: clamp(2rem, 6vw, 3rem); font-weight: 600; letter-spacing: -0.02em; }
+  nav { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  a {
+    color: var(--fg); text-decoration: none;
+    padding: 8px 18px; border: 1px solid var(--line); border-radius: 999px;
+    transition: border-color .15s, background .15s;
+  }
+  a:hover, a:focus-visible { border-color: var(--fg); outline: none; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Pavan Govu</h1>
+  <nav>
+    <a href="https://github.com/pavangovu" rel="me">GitHub</a>
+    <a href="https://www.linkedin.com/in/pavangovu" rel="me">LinkedIn</a>
+  </nav>
+</main>
+</body>
+</html>
